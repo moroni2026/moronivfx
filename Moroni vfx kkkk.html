@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Moroni VFX | Portfolio</title>
+    <style>
+        :root {
+            --main: #ff0055;
+            --secondary: #00f2ff;
+            --bg: #050505;
+        }
+
+        body {
+            background-color: var(--bg);
+            color: white;
+            font-family: 'Inter', sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+
+        /* Cabeçalho */
+        header {
+            padding: 40px;
+            text-align: center;
+            border-bottom: 1px solid #222;
+        }
+
+        h1 {
+            font-size: 3rem;
+            text-transform: uppercase;
+            letter-spacing: 10px;
+            margin: 0;
+            color: var(--main);
+            text-shadow: 0 0 15px var(--main);
+        }
+
+        /* Grid dos meus serviços */
+        .container {
+            max-width: 1000px;
+            margin: 50px auto;
+            padding: 20px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+        }
+
+        .card {
+            background: #111;
+            padding: 30px;
+            border-radius: 15px;
+            border: 1px solid #333;
+            transition: 0.4s;
+            text-align: center;
+        }
+
+        .card:hover {
+            border-color: var(--secondary);
+            transform: translateY(-10px);
+            box-shadow: 0 10px 30px rgba(0, 242, 255, 0.2);
+        }
+
+        .card h3 {
+            color: var(--secondary);
+            margin-bottom: 15px;
+        }
+
+        /* Abinha de tenho interesse kk */
+        .interest-section {
+            background: linear-gradient(45deg, #111, #1a1a1a);
+            padding: 60px;
+            text-align: center;
+            margin-top: 50px;
+            border-radius: 20px;
+            border: 1px dashed var(--main);
+        }
+
+        .btn-contato {
+            background: var(--main);
+            color: white;
+            padding: 15px 40px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.2rem;
+            display: inline-block;
+            transition: 0.3s;
+            box-shadow: 0 0 20px var(--main);
+        }
+
+        .btn-contato:hover {
+            transform: scale(1.1);
+            box-shadow: 0 0 40px var(--main);
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>MORONI VFX</h1>
+        <p>Visual Effects | 3D Animation | Programming</p>
+    </header>
+
+    <div class="container">
+        <div class="card">
+            <h3>Edição Profissional</h3>
+            <p>Tratamento de imagem e vídeo com foco em alta fidelidade e efeitos visuais :).</p>
+        </div>
+        <div class="card">
+            <h3>Animação 3D</h3>
+            <p>Criação de vizualizer, animação, motion graphics e simulações complexas :o .</p>
+        </div>
+        <div class="card">
+            <h3>Programação</h3>
+            <p>Desenvolvimento de cardápios e sites.</p>
+        </div>
+    </div>
+
+    <div class="container">
+        <section class="interest-section">
+            <h2>TENHO INTERESSE</h2>
+            <p>Gostou do meu trabalho? Vamos criar algo incrível juntos.</p>
+            <br>
+            <!-- link do meu perfil do insta -->
+            <a href="https://www.instagram.com/moronivfx/" target="_blank" class="btn-contato">Falar com @moronivfx</a>
+        </section>
+    </div>
+
+</body>
+
+</html>
